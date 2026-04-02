@@ -1,0 +1,8 @@
+output 0,output 1,output 2,output 3,timestamp
+,,,0,2026-03-26 00:46:37.864238
+,,,,2026-03-26 09:10:08.876005
+Find total revenue per customer,"'
+        SELECT customer_id, SUM(amount)
+        FROM orders
+        GROUP BY customer_id
+        ","[(1, 400.0), (2, 200.0)]",1,2026-03-26 09:10:13.015592

@@ -1,0 +1,44 @@
+name: sql-agent-env
+description: AI-powered SQL agent environment for querying relational databases
+
+version: 1.0
+
+observation_space:
+  type: object
+  properties:
+    question:
+      type: string
+    schema:
+      type: object
+  required:
+    - question
+    - schema
+
+action_space:
+  type: object
+  properties:
+    query:
+      type: string
+  required:
+    - query
+
+state_space:
+  type: object
+  properties:
+    question:
+      type: string
+    schema:
+      type: object
+
+reward:
+  type: float
+  range: [-1.0, 1.0]
+
+episode:
+  max_steps: 1
+
+metadata:
+  author: Snehangshu Das
+  project: AI SQL Agent
+  difficulty: easy-medium-hard
+  domain: data-analysis
